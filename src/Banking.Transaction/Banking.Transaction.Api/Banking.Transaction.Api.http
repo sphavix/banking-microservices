@@ -1,0 +1,6 @@
+@Banking.Transaction.Api_HostAddress = http://localhost:5124
+
+GET {{Banking.Transaction.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
