@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/1. Banking.Gateway/">
+    <Project Path="src/Banking.Gateway/Banking.Gateway.Api/Banking.Gateway.Api.csproj" />
+  </Folder>
+  <Folder Name="/src/2. Banking.Transaction/" />
+  <Folder Name="/src/3. Banking.Balance/" />
+  <Folder Name="/src/4. Banking.Transfer/" />
+  <Folder Name="/src/5. Banking.Notification/" />
+</Solution>
