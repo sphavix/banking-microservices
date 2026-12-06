@@ -9,6 +9,10 @@
   <Folder Name="/src/3. Banking.Balance/">
     <Project Path="src/Banking.Balance/Banking.Balance.Api/Banking.Balance.Api.csproj" />
   </Folder>
-  <Folder Name="/src/4. Banking.Transfer/" />
-  <Folder Name="/src/5. Banking.Notification/" />
+  <Folder Name="/src/4. Banking.Transfer/">
+    <Project Path="src/Banking.Transfer/Banking.Transfer.Api/Banking.Transfer.Api.csproj" />
+  </Folder>
+  <Folder Name="/src/5. Banking.Notification/">
+    <Project Path="src/Banking.Notification/Banking.Notification.Api/Banking.Notification.Api.csproj" />
+  </Folder>
 </Solution>
